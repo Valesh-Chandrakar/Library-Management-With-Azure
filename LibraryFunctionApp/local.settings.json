@@ -1,0 +1,10 @@
+{
+    "IsEncrypted": false,
+    "Values": {
+        "_NOTE": "Local dev only. Azure deployment ke time Function App Configuration mein env vars set karenge. Yeh file deploy nahi hoti.",
+
+        "KeyVaultUrl": "https://keyvaultlibrary.vault.azure.net/"
+
+
+    }
+}
